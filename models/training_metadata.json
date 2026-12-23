@@ -1,0 +1,532 @@
+{
+  "trained_at_utc": "2026-12-23T13:07:42+00:00",
+  "dataset": {
+    "dataset_name": "Smart City SYNTHETIC Demo Panel",
+    "dataset_kind": "synthetic_demo",
+    "rows": 97200,
+    "generated_at_utc": "2026-12-23T13:07:07+00:00",
+    "warning": "SYNTHETIC DATA FOR DEMONSTRATION ONLY - NOT REAL ACCIDENT RECORDS",
+    "generation_process": "hourly spatio-temporal latent logistic risk model with weather, traffic and road effects",
+    "days": 90,
+    "segments": 45,
+    "start_date": "2023-03-01",
+    "seed": 42,
+    "positive_rate": 0.10084,
+    "source": "utils/generate_demo_data.py",
+    "license": "Generated locally by this project; freely usable for demonstration"
+  },
+  "data_path": "C:\\Users\\ASUS\\OneDrive\\\ubb38\uc11c\\Default Project\\data\\smart_city_demo.csv",
+  "rows": 97200,
+  "feature_count": 105,
+  "numeric_input_columns": [
+    "latitude",
+    "longitude",
+    "speed_limit",
+    "lanes",
+    "traffic_volume",
+    "avg_speed",
+    "congestion_index",
+    "temperature_c",
+    "precipitation_mm",
+    "visibility_km",
+    "wind_speed_kmh",
+    "holiday",
+    "school_zone",
+    "signalized",
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "is_night",
+    "is_rush_hour",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "speed_to_limit",
+    "speeding_excess",
+    "volume_to_capacity",
+    "low_visibility",
+    "wet_weather",
+    "congestion_x_rain",
+    "congestion_x_night",
+    "night_x_low_vis",
+    "weather_severity",
+    "congestion_index_lag1",
+    "congestion_index_roll6_mean",
+    "avg_speed_lag1",
+    "avg_speed_roll6_mean",
+    "traffic_volume_lag1",
+    "traffic_volume_roll6_mean",
+    "precipitation_mm_lag1",
+    "precipitation_mm_roll6_mean",
+    "visibility_km_lag1",
+    "visibility_km_roll6_mean",
+    "congestion_roll6_delta",
+    "precip_roll6_sum"
+  ],
+  "categorical_input_columns": [
+    "segment_id",
+    "district",
+    "road_type",
+    "weather_condition"
+  ],
+  "feature_names": [
+    "latitude",
+    "longitude",
+    "speed_limit",
+    "lanes",
+    "traffic_volume",
+    "avg_speed",
+    "congestion_index",
+    "temperature_c",
+    "precipitation_mm",
+    "visibility_km",
+    "wind_speed_kmh",
+    "holiday",
+    "school_zone",
+    "signalized",
+    "hour",
+    "day_of_week",
+    "month",
+    "day_of_year",
+    "is_weekend",
+    "is_night",
+    "is_rush_hour",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "speed_to_limit",
+    "speeding_excess",
+    "volume_to_capacity",
+    "low_visibility",
+    "wet_weather",
+    "congestion_x_rain",
+    "congestion_x_night",
+    "night_x_low_vis",
+    "weather_severity",
+    "congestion_index_lag1",
+    "congestion_index_roll6_mean",
+    "avg_speed_lag1",
+    "avg_speed_roll6_mean",
+    "traffic_volume_lag1",
+    "traffic_volume_roll6_mean",
+    "precipitation_mm_lag1",
+    "precipitation_mm_roll6_mean",
+    "visibility_km_lag1",
+    "visibility_km_roll6_mean",
+    "congestion_roll6_delta",
+    "precip_roll6_sum",
+    "segment_id_SEG-000",
+    "segment_id_SEG-001",
+    "segment_id_SEG-002",
+    "segment_id_SEG-003",
+    "segment_id_SEG-004",
+    "segment_id_SEG-005",
+    "segment_id_SEG-006",
+    "segment_id_SEG-007",
+    "segment_id_SEG-008",
+    "segment_id_SEG-009",
+    "segment_id_SEG-010",
+    "segment_id_SEG-011",
+    "segment_id_SEG-012",
+    "segment_id_SEG-013",
+    "segment_id_SEG-014",
+    "segment_id_SEG-015",
+    "segment_id_SEG-016",
+    "segment_id_SEG-017",
+    "segment_id_SEG-018",
+    "segment_id_SEG-019",
+    "segment_id_SEG-020",
+    "segment_id_SEG-021",
+    "segment_id_SEG-022",
+    "segment_id_SEG-023",
+    "segment_id_SEG-024",
+    "segment_id_SEG-025",
+    "segment_id_SEG-026",
+    "segment_id_SEG-027",
+    "segment_id_SEG-028",
+    "segment_id_SEG-029",
+    "segment_id_SEG-030",
+    "segment_id_SEG-031",
+    "segment_id_SEG-032",
+    "segment_id_SEG-033",
+    "segment_id_SEG-034",
+    "segment_id_SEG-035",
+    "segment_id_SEG-036",
+    "segment_id_SEG-037",
+    "segment_id_SEG-038",
+    "segment_id_SEG-039",
+    "segment_id_SEG-040",
+    "segment_id_SEG-041",
+    "segment_id_SEG-042",
+    "segment_id_SEG-043",
+    "segment_id_SEG-044",
+    "district_Central",
+    "district_East",
+    "district_Harbor",
+    "district_North",
+    "district_South",
+    "district_West",
+    "road_type_arterial",
+    "road_type_expressway",
+    "road_type_highway",
+    "road_type_residential",
+    "weather_condition_clear",
+    "weather_condition_cloudy",
+    "weather_condition_fog",
+    "weather_condition_rain"
+  ],
+  "split": {
+    "strategy": "stratified train/validation/test",
+    "train": 68039,
+    "validation": 14581,
+    "test": 14580,
+    "train_positive_rate": 0.10085392201531475,
+    "validation_positive_rate": 0.10081613058089295,
+    "test_positive_rate": 0.10082304526748971
+  },
+  "cv_folds": 3,
+  "hyperparameter_tuning": false,
+  "models": {
+    "RandomForest": {
+      "cv": {
+        "folds": 3,
+        "accuracy": {
+          "mean": 0.8592718567983253,
+          "std": 0.0019781558865128593,
+          "fold_scores": [
+            0.861904761904762,
+            0.8587742504409172,
+            0.8571365580492967
+          ]
+        },
+        "precision": {
+          "mean": 0.332009837936507,
+          "std": 0.0057984331581356924,
+          "fold_scores": [
+            0.34014377601210743,
+            0.3288439955106622,
+            0.32704174228675137
+          ]
+        },
+        "recall": {
+          "mean": 0.3904118673193881,
+          "std": 0.004422217358140799,
+          "fold_scores": [
+            0.3930913860953214,
+            0.38417832167832167,
+            0.3939658941845212
+          ]
+        },
+        "f1": {
+          "mean": 0.35882259328465493,
+          "std": 0.004340570726320309,
+          "fold_scores": [
+            0.36470588235294116,
+            0.3543640395081637,
+            0.35739785799286
+          ]
+        },
+        "pr_auc": {
+          "mean": 0.2864806396397373,
+          "std": 0.00789402468981174,
+          "fold_scores": [
+            0.28426044402513134,
+            0.278115691944263,
+            0.2970657829498175
+          ]
+        },
+        "roc_auc": {
+          "mean": 0.7190645271448668,
+          "std": 0.0019011508956263252,
+          "fold_scores": [
+            0.7195973840745572,
+            0.7165158608065141,
+            0.721080336553529
+          ]
+        }
+      },
+      "validation": {
+        "threshold": 0.5,
+        "accuracy": 0.8555654619024758,
+        "precision": 0.3239202657807309,
+        "recall": 0.3979591836734694,
+        "f1_score": 0.35714285714285715,
+        "pr_auc": 0.2906929865806363,
+        "roc_auc": 0.7122320822158472,
+        "confusion_matrix": [
+          [
+            11890,
+            1221
+          ],
+          [
+            885,
+            585
+          ]
+        ],
+        "support": {
+          "class_0": 12775,
+          "class_1": 1806
+        },
+        "predicted_positive_rate": 0.12385981757081133
+      },
+      "test": {
+        "threshold": 0.5,
+        "accuracy": 0.8500685871056242,
+        "precision": 0.32010050251256283,
+        "recall": 0.43333333333333335,
+        "f1_score": 0.36820809248554914,
+        "pr_auc": 0.30176375391237564,
+        "roc_auc": 0.7396396270178552,
+        "confusion_matrix": [
+          [
+            11757,
+            1353
+          ],
+          [
+            833,
+            637
+          ]
+        ],
+        "support": {
+          "class_0": 12590,
+          "class_1": 1990
+        },
+        "predicted_positive_rate": 0.1364883401920439,
+        "classification_report": {
+          "low_risk": {
+            "precision": 0.9338363780778396,
+            "recall": 0.8967963386727689,
+            "f1-score": 0.9149416342412451,
+            "support": 13110.0
+          },
+          "high_risk": {
+            "precision": 0.32010050251256283,
+            "recall": 0.43333333333333335,
+            "f1-score": 0.36820809248554914,
+            "support": 1470.0
+          },
+          "accuracy": 0.8500685871056242,
+          "macro avg": {
+            "precision": 0.6269684402952012,
+            "recall": 0.6650648360030511,
+            "f1-score": 0.6415748633633971,
+            "support": 14580.0
+          },
+          "weighted avg": {
+            "precision": 0.8719576581134393,
+            "recall": 0.8500685871056242,
+            "f1-score": 0.8598182936115556,
+            "support": 14580.0
+          }
+        }
+      },
+      "fit_seconds": 12.91,
+      "estimator_params": {
+        "bootstrap": true,
+        "categorical_features": null,
+        "ccp_alpha": 0.0,
+        "class_weight": "balanced_subsample",
+        "criterion": "gini",
+        "max_depth": 14,
+        "max_features": "sqrt",
+        "max_leaf_nodes": null,
+        "max_samples": null,
+        "min_impurity_decrease": 0.0,
+        "min_samples_leaf": 5,
+        "min_samples_split": 2,
+        "min_weight_fraction_leaf": 0.0,
+        "monotonic_cst": null,
+        "n_estimators": 180,
+        "n_jobs": -1,
+        "oob_score": false,
+        "random_state": 42,
+        "verbose": 0,
+        "warm_start": false
+      }
+    },
+    "XGBoost": {
+      "cv": {
+        "folds": 3,
+        "accuracy": {
+          "mean": 0.7874601157856347,
+          "std": 0.0035907093466682016,
+          "fold_scores": [
+            0.7837742504409171,
+            0.7923280423280423,
+            0.7862780545879448
+          ]
+        },
+        "precision": {
+          "mean": 0.24083441568303054,
+          "std": 0.0029472464463250986,
+          "fold_scores": [
+            0.23782809056301343,
+            0.2448377581120944,
+            0.23983739837398374
+          ]
+        },
+        "recall": {
+          "mean": 0.5142824854783753,
+          "std": 0.0047052915470449305,
+          "fold_scores": [
+            0.5190205509400962,
+            0.5078671328671329,
+            0.5159597726278968
+          ]
+        },
+        "f1": {
+          "mean": 0.32801438366253177,
+          "std": 0.0017616460302480078,
+          "fold_scores": [
+            0.3261885133278373,
+            0.33039522320159226,
+            0.3274594144581657
+          ]
+        },
+        "pr_auc": {
+          "mean": 0.29399438580908,
+          "std": 0.010126027494379667,
+          "fold_scores": [
+            0.28639009631843393,
+            0.2872876897414381,
+            0.3083053713673679
+          ]
+        },
+        "roc_auc": {
+          "mean": 0.7192050568416244,
+          "std": 0.001822513339371808,
+          "fold_scores": [
+            0.7189609610592178,
+            0.7171050234460516,
+            0.7215491860196039
+          ]
+        }
+      },
+      "validation": {
+        "threshold": 0.5,
+        "accuracy": 0.7796447431589054,
+        "precision": 0.23470319634703196,
+        "recall": 0.5244897959183673,
+        "f1_score": 0.32429022082018927,
+        "pr_auc": 0.2923015677828112,
+        "roc_auc": 0.7182124165355257,
+        "confusion_matrix": [
+          [
+            10597,
+            2514
+          ],
+          [
+            699,
+            771
+          ]
+        ],
+        "support": {
+          "class_0": 11296,
+          "class_1": 3285
+        },
+        "predicted_positive_rate": 0.22529318976750565
+      },
+      "test": {
+        "threshold": 0.5,
+        "accuracy": 0.7811385459533607,
+        "precision": 0.24668825434206654,
+        "recall": 0.5700680272108843,
+        "f1_score": 0.3443599753441545,
+        "pr_auc": 0.30978724325605034,
+        "roc_auc": 0.7442514412324808,
+        "confusion_matrix": [
+          [
+            10551,
+            2559
+          ],
+          [
+            632,
+            838
+          ]
+        ],
+        "support": {
+          "class_0": 11183,
+          "class_1": 3397
+        },
+        "predicted_positive_rate": 0.2329903978052126,
+        "classification_report": {
+          "low_risk": {
+            "precision": 0.9434856478583564,
+            "recall": 0.8048054919908467,
+            "f1-score": 0.8686452887663113,
+            "support": 13110.0
+          },
+          "high_risk": {
+            "precision": 0.24668825434206654,
+            "recall": 0.5700680272108843,
+            "f1-score": 0.3443599753441545,
+            "support": 1470.0
+          },
+          "accuracy": 0.7811385459533607,
+          "macro avg": {
+            "precision": 0.5950869511002115,
+            "recall": 0.6874367596008655,
+            "f1-score": 0.6065026320552329,
+            "support": 14580.0
+          },
+          "weighted avg": {
+            "precision": 0.8732324127095946,
+            "recall": 0.7811385459533607,
+            "f1-score": 0.8157852468780692,
+            "support": 14580.0
+          }
+        }
+      },
+      "fit_seconds": 9.33,
+      "estimator_params": {
+        "objective": "binary:logistic",
+        "base_score": null,
+        "booster": null,
+        "callbacks": null,
+        "colsample_bylevel": null,
+        "colsample_bynode": null,
+        "colsample_bytree": 0.8,
+        "device": null,
+        "early_stopping_rounds": null,
+        "enable_categorical": true,
+        "eval_metric": "logloss",
+        "feature_types": null,
+        "feature_weights": null,
+        "gamma": null,
+        "grow_policy": null,
+        "importance_type": null,
+        "interaction_constraints": null,
+        "learning_rate": 0.06,
+        "max_bin": null,
+        "max_cat_threshold": null,
+        "max_cat_to_onehot": null,
+        "max_delta_step": null,
+        "max_depth": 5,
+        "max_leaves": null,
+        "min_child_weight": 3,
+        "missing": NaN,
+        "monotone_constraints": null,
+        "multi_strategy": null,
+        "n_estimators": 300,
+        "n_jobs": -1,
+        "num_parallel_tree": null,
+        "random_state": 42,
+        "reg_alpha": null,
+        "reg_lambda": 2.0,
+        "sampling_method": null,
+        "scale_pos_weight": 8.915330807344798,
+        "subsample": 0.85,
+        "tree_method": "hist",
+        "validate_parameters": null,
+        "verbosity": null
+      }
+    }
+  },
+  "best_model": "XGBoost",
+  "selection_criterion": "highest validation PR-AUC",
+  "total_seconds": 24.18
+}

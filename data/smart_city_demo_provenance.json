@@ -1,0 +1,15 @@
+{
+  "dataset_name": "Smart City SYNTHETIC Demo Panel",
+  "dataset_kind": "synthetic_demo",
+  "rows": 97200,
+  "generated_at_utc": "2026-12-23T13:07:07+00:00",
+  "warning": "SYNTHETIC DATA FOR DEMONSTRATION ONLY - NOT REAL ACCIDENT RECORDS",
+  "generation_process": "hourly spatio-temporal latent logistic risk model with weather, traffic and road effects",
+  "days": 90,
+  "segments": 45,
+  "start_date": "2023-03-01",
+  "seed": 42,
+  "positive_rate": 0.10084,
+  "source": "utils/generate_demo_data.py",
+  "license": "Generated locally by this project; freely usable for demonstration"
+}

@@ -1,0 +1,13 @@
+# Smart City Accident Risk Predictor - local-only dependencies (no API keys required)
+numpy>=1.26,<3
+pandas>=2.1,<3
+scikit-learn>=1.4,<2
+xgboost>=2.0,<4
+tensorflow>=2.16,<3
+streamlit>=1.40,<2
+plotly>=5.20,<7
+folium>=0.16,<1
+shap>=0.45,<1
+matplotlib>=3.8,<4
+joblib>=1.3,<2
+pytest>=8.0,<10

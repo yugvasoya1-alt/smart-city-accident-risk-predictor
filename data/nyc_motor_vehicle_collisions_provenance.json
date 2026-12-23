@@ -1,0 +1,12 @@
+{
+  "dataset_name": "NYC Motor Vehicle Collisions (GENUINE)",
+  "dataset_kind": "genuine",
+  "rows": 3000,
+  "generated_at_utc": "2026-12-23T07:20:22+00:00",
+  "provider": "NYC Open Data / NYPD",
+  "source_url": "https://data.cityofnewyork.us/Transportation/Motor-Vehicle-Collisions-Crashes/h9gi-nx95",
+  "download_endpoint": "https://data.cityofnewyork.us/resource/h9gi-nx95.csv?$limit=3000&$order=crash_date",
+  "license": "NYC Open Data Terms of Use / Open Government Licence (public domain municipal data)",
+  "target_definition": "accident_risk = 1 if number_of_persons_injured + number_of_persons_killed > 0 else 0",
+  "feature_caveat": "NYC crash records do not include weather/traffic sensor measurements; these columns are NaN and imputed by preprocessing. Post-crash contributing factors are intentionally excluded to avoid target leakage."
+}

@@ -1,0 +1,28 @@
+# Python / local env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local run logs / temp outputs
+*.log
+fetch.err
+fetch.log
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# local bundles
+*.zip
+train_dl.err
+

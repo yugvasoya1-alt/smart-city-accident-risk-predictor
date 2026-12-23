@@ -1,0 +1,221 @@
+{
+  "generated_at_utc": "2026-12-23T12:39:40+00:00",
+  "note": "Fair comparison on the SAME chronological holdout window (latest 15% of timestamps). This is stricter than random stratified splitting because it tests future periods and includes distribution shift.",
+  "chronological_test_window": {
+    "rows": 14580,
+    "positive_rate": 0.06193415637860082,
+    "start_timestamp": "2023-05-16T12:00:00.000000000",
+    "end_timestamp": "2023-05-29T23:00:00.000000000"
+  },
+  "models": {
+    "RandomForest": {
+      "threshold": 0.5,
+      "accuracy": 0.9388888888888889,
+      "precision": 0.5681818181818182,
+      "recall": 0.05537098560354374,
+      "f1_score": 0.10090817356205853,
+      "pr_auc": 0.22378312273198991,
+      "roc_auc": 0.7791353122438581,
+      "confusion_matrix": [
+        [
+          13639,
+          38
+        ],
+        [
+          853,
+          50
+        ]
+      ],
+      "support": {
+        "class_0": 14492,
+        "class_1": 88
+      },
+      "predicted_positive_rate": 0.006035665294924554,
+      "classification_report": {
+        "low_risk": {
+          "precision": 0.9411399392768424,
+          "recall": 0.9972216129268114,
+          "f1-score": 0.9683694841847421,
+          "support": 13677.0
+        },
+        "high_risk": {
+          "precision": 0.5681818181818182,
+          "recall": 0.05537098560354374,
+          "f1-score": 0.10090817356205853,
+          "support": 903.0
+        },
+        "accuracy": 0.9388888888888889,
+        "macro avg": {
+          "precision": 0.7546608787293303,
+          "recall": 0.5262962992651776,
+          "f1-score": 0.5346388288734003,
+          "support": 14580.0
+        },
+        "weighted avg": {
+          "precision": 0.918041092682274,
+          "recall": 0.9388888888888889,
+          "f1-score": 0.9146439997202509,
+          "support": 14580.0
+        }
+      }
+    },
+    "XGBoost": {
+      "threshold": 0.5,
+      "accuracy": 0.9169410150891633,
+      "precision": 0.23076923076923078,
+      "recall": 0.1461794019933555,
+      "f1_score": 0.17898305084745764,
+      "pr_auc": 0.1521002850801448,
+      "roc_auc": 0.7112258367812166,
+      "confusion_matrix": [
+        [
+          13237,
+          440
+        ],
+        [
+          771,
+          132
+        ]
+      ],
+      "support": {
+        "class_0": 14008,
+        "class_1": 572
+      },
+      "predicted_positive_rate": 0.0392318244170096,
+      "classification_report": {
+        "low_risk": {
+          "precision": 0.9449600228440891,
+          "recall": 0.9678292023104482,
+          "f1-score": 0.9562579013906447,
+          "support": 13677.0
+        },
+        "high_risk": {
+          "precision": 0.23076923076923078,
+          "recall": 0.1461794019933555,
+          "f1-score": 0.17898305084745764,
+          "support": 903.0
+        },
+        "accuracy": 0.9169410150891633,
+        "macro avg": {
+          "precision": 0.58786462680666,
+          "recall": 0.5570043021519019,
+          "f1-score": 0.5676204761190512,
+          "support": 14580.0
+        },
+        "weighted avg": {
+          "precision": 0.9007272186435681,
+          "recall": 0.9169410150891633,
+          "f1-score": 0.9081180392479494,
+          "support": 14580.0
+        }
+      }
+    },
+    "ChronologicalLSTM": {
+      "threshold": 0.5,
+      "accuracy": 0.9113168724279835,
+      "precision": 0.12927756653992395,
+      "recall": 0.0753045404208195,
+      "f1_score": 0.09517144856543037,
+      "pr_auc": 0.09604067006547572,
+      "roc_auc": 0.6093290940947251,
+      "confusion_matrix": [
+        [
+          13219,
+          458
+        ],
+        [
+          835,
+          68
+        ]
+      ],
+      "support": {
+        "class_0": 14054,
+        "class_1": 526
+      },
+      "predicted_positive_rate": 0.03607681755829904,
+      "classification_report": {
+        "low_risk": {
+          "precision": 0.9405863099473459,
+          "recall": 0.9665131242231484,
+          "f1-score": 0.9533734809419062,
+          "support": 13677.0
+        },
+        "high_risk": {
+          "precision": 0.12927756653992395,
+          "recall": 0.0753045404208195,
+          "f1-score": 0.09517144856543037,
+          "support": 903.0
+        },
+        "accuracy": 0.9113168724279835,
+        "macro avg": {
+          "precision": 0.5349319382436349,
+          "recall": 0.5209088323219839,
+          "f1-score": 0.5242724647536683,
+          "support": 14580.0
+        },
+        "weighted avg": {
+          "precision": 0.8903385873618246,
+          "recall": 0.9113168724279835,
+          "f1-score": 0.9002214620642685,
+          "support": 14580.0
+        }
+      }
+    }
+  },
+  "baselines": {
+    "always_negative": {
+      "threshold": 0.5,
+      "accuracy": 0.9380658436213992,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "pr_auc": 0.06193415637860082,
+      "roc_auc": 0.5,
+      "confusion_matrix": [
+        [
+          13677,
+          0
+        ],
+        [
+          903,
+          0
+        ]
+      ],
+      "support": {
+        "class_0": 14580,
+        "class_1": 0
+      },
+      "predicted_positive_rate": 0.0,
+      "classification_report": {
+        "low_risk": {
+          "precision": 0.9380658436213992,
+          "recall": 1.0,
+          "f1-score": 0.9680433167002866,
+          "support": 13677.0
+        },
+        "high_risk": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 903.0
+        },
+        "accuracy": 0.9380658436213992,
+        "macro avg": {
+          "precision": 0.4690329218106996,
+          "recall": 0.5,
+          "f1-score": 0.4840216583501433,
+          "support": 14580.0
+        },
+        "weighted avg": {
+          "precision": 0.8799675269691273,
+          "recall": 0.9380658436213992,
+          "f1-score": 0.9080883705425118,
+          "support": 14580.0
+        }
+      }
+    },
+    "prevalence_probability": {
+      "pr_auc": 0.06193415637860082
+    }
+  }
+}
