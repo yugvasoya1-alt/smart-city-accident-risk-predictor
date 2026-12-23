@@ -26,3 +26,5 @@ fetch.log
 *.zip
 train_dl.err
 
+*.err
+
